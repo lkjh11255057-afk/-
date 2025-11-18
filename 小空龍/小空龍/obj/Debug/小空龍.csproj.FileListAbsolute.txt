@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.Form1.resources
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.Properties.Resources.resources
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.csproj.GenerateResource.cache
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\小空龍\小空龍\bin\Debug\小空龍.exe.config
+C:\Users\user\Desktop\小空龍\小空龍\bin\Debug\小空龍.exe
+C:\Users\user\Desktop\小空龍\小空龍\bin\Debug\小空龍.pdb
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.exe
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.pdb
+C:\Users\user\Desktop\小空龍\小空龍\obj\Debug\小空龍.exe.config
